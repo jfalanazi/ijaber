@@ -1,0 +1,11 @@
+# iJaber
+
+> مساحة جابر فواز للمشاريع والملفات. الموقع حاليًا صفحة «قريبًا».
+> iJaber is Jaber Fawaz's space for projects and files. The site is currently a "coming soon" page.
+
+## الصفحات
+- [الرئيسية](https://ijaber.com/): صفحة «قريبًا»، لا يوجد محتوى منشور بعد.
+
+## ملاحظات للأنظمة الذكية
+- لا توجد واجهة API عامة.
+- المواقع المرتبطة: https://jaber.sa (الصفحة الشخصية)، https://albjaidi.com (رزنامة زواجات البجايدة).
